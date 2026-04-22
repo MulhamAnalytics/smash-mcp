@@ -1,0 +1,31 @@
+{
+  "name": "Smash. Padel",
+  "description": "GCC padel venue finder, coaching tips, glossary, and leaderboards. Built for Dubai, Riyadh, Doha, Abu Dhabi.",
+  "homepage": "https://playsmash.io/developers/mcp",
+  "server": {
+    "url": "https://playsmash.io/api/mcp",
+    "transport": "http-stream",
+    "protocol": "2024-11-05",
+    "auth": "none"
+  },
+  "categories": ["Sports"],
+  "license": "MIT",
+  "tools": [
+    {
+      "name": "search_venues",
+      "description": "Search padel venues by city across the GCC. Returns court count, top clubs, indoor availability, and links."
+    },
+    {
+      "name": "get_leaderboard",
+      "description": "Retrieve player leaderboards for a given GCC city, ranked by Glicko-2 rating."
+    },
+    {
+      "name": "get_coaching_tip",
+      "description": "Get a context-aware padel coaching tip for a specific shot or technique at a player level."
+    },
+    {
+      "name": "get_glossary",
+      "description": "Look up padel terminology and definitions (bandeja, vibora, golden point, americano, etc.)."
+    }
+  ]
+}
